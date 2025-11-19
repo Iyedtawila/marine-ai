@@ -1,0 +1,11 @@
+train: dataset/images/train
+val: dataset/images/val
+
+nc: 6
+names:
+  0: ignored
+  1: swimmer
+  2: boat
+  3: jetski
+  4: life_saving_appliances
+  5: buoy
